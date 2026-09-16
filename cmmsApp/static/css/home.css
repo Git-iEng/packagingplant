@@ -947,13 +947,8 @@ html { scroll-behavior: smooth; }
 
 /* 3) Force the CONTACT FORM (last section) button to match teal
       This targets common patterns: button, submit input, .btn classes */
-#contact button,
-#contact input[type="submit"],
-#contact input[type="button"],
-#contact .btn,
-#contact .button,
-#contact .submit,
-#contact .submit-btn{
+/* Updated by Diptee on 16-Sep-2026: START */
+#contact #consult-submit{
   background: linear-gradient(135deg, #0f766e, #155e75) !important;
   color: #ffffff !important;
   border: 1px solid transparent !important;
@@ -966,23 +961,16 @@ html { scroll-behavior: smooth; }
   text-decoration: none !important;
 }
 
-#contact button:hover,
-#contact input[type="submit"]:hover,
-#contact input[type="button"]:hover,
-#contact .btn:hover,
-#contact .button:hover,
-#contact .submit:hover,
-#contact .submit-btn:hover{
+#contact #consult-submit:hover{
   transform: translateY(-2px);
 }
 
 /* Optional: if the form has orange focus/outline, make it teal */
-#contact button:focus,
-#contact input[type="submit"]:focus,
-#contact input[type="button"]:focus{
+#contact #consult-submit:focus{
   outline: none;
   box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.22) !important;
 }
+/* Updated by Diptee on 16-Sep-2026: END */
 
 /* 4) Right-side images: make them look like the same “card” layout
       Applies to overview + feature section media images */
@@ -2066,11 +2054,9 @@ html { scroll-behavior: smooth; }
 
 /* 3) Force the CONTACT FORM (last section) button to match teal
       This targets common patterns: button, submit input, .btn classes */
-#contact button,
+/* Updated by Diptee on 16-Sep-2026: START */
+#contact #consult-submit,
 #contact input[type="submit"],
-#contact input[type="button"],
-#contact .btn,
-#contact .button,
 #contact .submit,
 #contact .submit-btn{
   background: linear-gradient(135deg, #0f766e, #155e75) !important;
@@ -2085,20 +2071,16 @@ html { scroll-behavior: smooth; }
   text-decoration: none !important;
 }
 
-#contact button:hover,
+#contact #consult-submit:hover,
 #contact input[type="submit"]:hover,
-#contact input[type="button"]:hover,
-#contact .btn:hover,
-#contact .button:hover,
 #contact .submit:hover,
 #contact .submit-btn:hover{
   transform: translateY(-2px);
 }
 
 /* Optional: if the form has orange focus/outline, make it teal */
-#contact button:focus,
-#contact input[type="submit"]:focus,
-#contact input[type="button"]:focus{
+#contact #consult-submit:focus,
+#contact input[type="submit"]:focus{
   outline: none;
   box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.22) !important;
 }
